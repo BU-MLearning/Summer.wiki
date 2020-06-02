@@ -9,3 +9,9 @@
 `from google.colab import files
 uploaded = files.upload()
 `
+
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
