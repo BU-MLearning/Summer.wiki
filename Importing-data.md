@@ -13,6 +13,13 @@ uploaded = files.upload()
 2. จะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา
 3. เลือกไฟล์ข้อมูลที่จะนำเข้า
 
+4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
+
+```
+import pandas as pd
+import io
+train_data = pd.read_csv(io.StringIO(uploaded['train.csv'].decode('utf-8')))
+```
 
  
 ## ข้อมูลอยู่บน google drive
