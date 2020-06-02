@@ -11,8 +11,8 @@ from google.colab import files
 uploaded = files.upload()
 ```
 
-```python
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
+## ข้อมูลอยู่บน google drive
+``` python
+from google.colab import files
+uploaded = files.upload()
 ```
