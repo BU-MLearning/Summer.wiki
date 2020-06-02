@@ -22,7 +22,7 @@ train_data = pd.read_csv(io.StringIO(uploaded['iris.csv'].decode('utf-8')))
 ```
 หมายเหตุ: สมมติว่าไฟล์ข้อมูลที่ import เข้ามาจาก computer มีชื่อว่า iris.csv
  
-5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง
+5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง `print(train_data)`
 ``` python
 print(train_data)
 
