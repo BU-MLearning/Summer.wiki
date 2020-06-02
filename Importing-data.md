@@ -22,6 +22,13 @@ train_data = pd.read_csv(io.StringIO(uploaded['iris.csv'].decode('utf-8')))
 ```
 หมายเหตุ: สมมติว่าไฟล์ข้อมูลที่ import เข้ามาจาก computer มีชื่อว่า iris.csv
  
+5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง
+``` python
+print(train_data)
+
+```
+
+
 ## นำเข้าข้อมูลที่อยู่ใน google drive
 1. เชื่อม google drive ของผู้ใช้ เข้ากับ Colab ด้วยการรันคำสั่งด้านล่าง 
 ``` python
