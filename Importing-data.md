@@ -4,7 +4,7 @@
 * นำเข้าข้อมูลที่อยู่บนเครื่อง computer หรือ notebook ของผู้ใช้ 
 * นำเข้าข้อมูลที่อยู่ใน google drive ของผู้ใช้   
 
-## ข้อมูลอยู่บน computer
+## นำเข้าข้อมูลที่อยู่บน computer
 1. รันคำสั่งด้านล่างลงใน colab
 ``` python
 from google.colab import files
@@ -22,7 +22,7 @@ train_data = pd.read_csv(io.StringIO(uploaded['train.csv'].decode('utf-8')))
 ```
 
  
-## ข้อมูลอยู่บน google drive
+## นำเข้าข้อมูลที่อยู่บน google drive
 1. เชื่อม google drive ของผู้ใช้ เข้ากับ Colab ด้วยการรันคำสั่งด้านล่าง 
 ``` python
 from google.colab import drive
