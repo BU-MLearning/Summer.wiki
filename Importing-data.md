@@ -12,9 +12,9 @@ uploaded = files.upload()
 ```
 2. จากนั้นจะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา (ดูรุปด้านล่าง)
 
-
  
 ## ข้อมูลอยู่บน google drive
+1. เชื่อม google drive ของผู้ใช้ เข้ากับ Colab ด้วยคำสั่งด้านล่าง 
 ``` python
 from google.colab import drive
 drive.mount('/content/gdrive')
