@@ -6,9 +6,10 @@
 
 ## ข้อมูลอยู่บน computer
 
-`from google.colab import files
+``` python
+from google.colab import files
 uploaded = files.upload()
-`
+```
 
 ```python
 require 'redcarpet'
