@@ -14,7 +14,7 @@ uploaded = files.upload()
 
  
 ## ข้อมูลอยู่บน google drive
-1. เชื่อม google drive ของผู้ใช้ เข้ากับ Colab ด้วยคำสั่งด้านล่าง 
+1. เชื่อม google drive ของผู้ใช้ เข้ากับ Colab ด้วยการรันคำสั่งด้านล่าง 
 ``` python
 from google.colab import drive
 drive.mount('/content/gdrive')
