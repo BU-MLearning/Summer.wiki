@@ -15,7 +15,7 @@ uploaded = files.upload()
 
 4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
 
-```
+``` python
 import pandas as pd
 import io
 train_data = pd.read_csv(io.StringIO(uploaded['train.csv'].decode('utf-8')))
