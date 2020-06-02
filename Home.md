@@ -1,2 +1,2 @@
-* การ import ข้อมูลเข้ามาใช้งานใน Google Colab
+* [importing dataset](https://github.com/BU-MLearning/Summer/wiki/importing-data)
 * การจัดการกับ DataFrame เบื้องต้น 
