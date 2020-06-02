@@ -5,12 +5,15 @@
 * นำเข้าข้อมูลที่อยู่ใน google drive ของผู้ใช้   
 
 ## ข้อมูลอยู่บน computer
-
+1. พิมพ์โค๊ดด้านล่างลงใน colab แล้วรัน
 ``` python
 from google.colab import files
 uploaded = files.upload()
 ```
+2. จากนั้นจะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา (ดูรุปด้านล่าง)
 
+
+ 
 ## ข้อมูลอยู่บน google drive
 ``` python
 from google.colab import drive
