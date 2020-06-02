@@ -13,6 +13,7 @@ uploaded = files.upload()
 
 ## ข้อมูลอยู่บน google drive
 ``` python
-from google.colab import files
-uploaded = files.upload()
+from google.colab import drive
+drive.mount('/content/gdrive')
+
 ```
