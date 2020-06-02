@@ -4,7 +4,7 @@
 * นำเข้าข้อมูลที่อยู่บนเครื่อง computer หรือ notebook ของผู้ใช้ 
 * นำเข้าข้อมูลที่อยู่ใน google drive ของผู้ใช้   
 
-## นำเข้าข้อมูลที่อยู่บน computer
+## นำเข้าข้อมูลที่อยู่ใน computer
 1. รันคำสั่งด้านล่างลงใน colab
 ``` python
 from google.colab import files
@@ -18,11 +18,11 @@ uploaded = files.upload()
 ``` python
 import pandas as pd
 import io
-train_data = pd.read_csv(io.StringIO(uploaded['train.csv'].decode('utf-8')))
+train_data = pd.read_csv(io.StringIO(uploaded['iris.csv'].decode('utf-8')))
 ```
-
+หมายเหตุ: สมมติว่าไฟล์ข้อมูลที่ import เข้ามาจาก computer มีชื่อว่า iris.csv
  
-## นำเข้าข้อมูลที่อยู่บน google drive
+## นำเข้าข้อมูลที่อยู่ใน google drive
 1. เชื่อม google drive ของผู้ใช้ เข้ากับ Colab ด้วยการรันคำสั่งด้านล่าง 
 ``` python
 from google.colab import drive
