@@ -12,7 +12,7 @@ uploaded = files.upload()
 ```
 2. จะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา
 ![](https://github.com/BU-MLearning/Summer/blob/master/upload_button.jpg)
-3. เลือกไฟล์ข้อมูลที่จะนำเข้า สมมติว่าเลือก upload ไฟล์ที่ชื่อ `iris.csv`
+3. เลือกไฟล์ข้อมูลที่จะอัพโหลด สมมติว่าเลือกไฟล์ที่ชื่อ `iris.csv`
 
 4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
 
@@ -20,9 +20,7 @@ uploaded = files.upload()
 import pandas as pd
 import io
 train_data = pd.read_csv(io.StringIO(uploaded['iris.csv'].decode('utf-8')))
-```
-หมายเหตุ: สมมติว่าไฟล์ข้อมูลที่ import เข้ามาจาก computer มีชื่อว่า iris.csv
- 
+``` 
 5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง `print(train_data)`
 ``` python
 print(train_data)
