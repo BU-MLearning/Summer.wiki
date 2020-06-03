@@ -12,7 +12,7 @@ uploaded = files.upload()
 ```
 2. จะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา
 ![](https://github.com/BU-MLearning/Summer/blob/master/upload_button.jpg)
-3. เลือกไฟล์ข้อมูลที่จะนำเข้า
+3. เลือกไฟล์ข้อมูลที่จะนำเข้า สมมติว่าเลือก upload ไฟล์ที่ชื่อ `iris.csv`
 
 4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
 
