@@ -11,7 +11,7 @@ from google.colab import files
 uploaded = files.upload()
 ```
 2. จะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา
-![](D:\Documents\Teaching\AI_Module_engineering\Summer\upload_button.jpg)
+![](https://github.com/BU-MLearning/Summer/blob/master/upload_button.jpg)
 3. เลือกไฟล์ข้อมูลที่จะนำเข้า
 
 4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
