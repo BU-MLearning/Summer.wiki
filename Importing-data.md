@@ -32,3 +32,4 @@ from google.colab import drive
 drive.mount('/content/gdrive')
 
 ```
+![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive.png)
