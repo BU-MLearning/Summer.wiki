@@ -33,3 +33,7 @@ drive.mount('/content/gdrive')
 
 ```
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive.png)
+
+2. copy รหัสเพื่อนำกลับไปวางในช่องที่ colab เตรียมไว้ให้
+![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive2.png)
+
