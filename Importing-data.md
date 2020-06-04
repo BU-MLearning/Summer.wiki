@@ -23,9 +23,6 @@ import io
 train_data = pd.read_csv(io.StringIO(uploaded['iris.csv'].decode('utf-8')))
 ``` 
 5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง `print(train_data)`
-``` python
-print(train_data)
-```
 ![](https://github.com/BU-MLearning/Summer/blob/master/print_iris2.jpg)
 
 ## นำเข้าข้อมูลที่อยู่ใน google drive
