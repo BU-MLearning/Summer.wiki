@@ -37,4 +37,4 @@ drive.mount('/content/gdrive')
 
 3. หลังจากการเชื่อมต่อสำเร็จจะเห็น `Mounted at /content/gdrive`
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive3.png)
-
+ถึงตรงนี้เราสามารถพิมพ์คำสั่ง command line ประเภท `ls` หรือ `cd` หรือ `pwd` 
