@@ -32,9 +32,9 @@ from google.colab import drive
 drive.mount('/content/gdrive')
 
 ```
-2. คลิ๊กที่ลิ้งค์เพื่อไป copy รหัสและนำกลับมาวางในช่องที่ colab เตรียมไว้ให้
+2. คลิ๊กที่ลิ้งค์เพื่อไป copy รหัสและนำกลับมาวางในช่องที่ colab เตรียมไว้ให้ และกด Enter
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive.png)
 
-
-![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive2.png)
+3. หลังจากการเชื่อมต่อสำเร็จจะเห็น `Mounted at /content/gdrive`
+![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive3.png)
 
