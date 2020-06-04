@@ -12,9 +12,9 @@ uploaded = files.upload()
 ```
 2. จะเห็นปุ่มให้กดเลือกไฟล์ข้อมูลที่ต้องการ import เข้ามา
 ![](https://github.com/BU-MLearning/Summer/blob/master/upload_button.jpg)
-3. เลือกไฟล์ข้อมูลที่จะอัพโหลด สมมติว่าเลือกไฟล์ที่ชื่อ `iris.csv` 
+3. เลือกไฟล์ข้อมูลที่จะอัพโหลด สมมติว่าเลือกไฟล์ที่ชื่อ `iris.csv` <br>
 หมายเหตุ: `files.upload` จะเก็บไฟล์ที่อัพโหลดไว้ในรูปของ `dictionary` และใส่ชื่อเดียวกับไฟล์ต้นฉบับที่อัพโหลดขึ้นมา ในที่นี้ก็คือ `iris.csv` 
-files.upload returns a dictionary of the files which were uploaded. The dictionary is keyed by the file name
+
 
 4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
 
