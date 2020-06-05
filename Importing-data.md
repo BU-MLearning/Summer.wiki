@@ -5,7 +5,7 @@
 * นำเข้าข้อมูลที่อยู่ใน google drive ของผู้ใช้   
 
 ## นำเข้าข้อมูลที่อยู่ใน computer
-1. รันคำสั่งด้านล่างใน colab
+1. > รันคำสั่งด้านล่างใน colab
 ``` python
 from google.colab import files
 uploaded = files.upload()
