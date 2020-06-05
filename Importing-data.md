@@ -2,17 +2,19 @@
 
 การใช้ colab เพื่อทำ Machine Learning (ML) จำเป็นอย่างยิ่งที่ต้องนำเข้าข้อมูล (import) มาในสถาพแวดล้อมของ colab เพราะข้อมูลถือว่าเป็นจุดเริ่มต้นที่สำคัญที่สุดของการทำ ML เลยก็ว่าได้ ดังนั้นในบทความนี้จะพูดถึงวิธีการนำเข้าไฟล์ข้อมูล 3 วิธี คือ
 * นำเข้าข้อมูลจาก URL
-* นำเข้าข้อมูลจาก computer ของผู้ใช้ 
-* นำเข้าข้อมูลจาก google drive ของผู้ใช้   
+* นำเข้าข้อมูลจาก computer
+* นำเข้าข้อมูลจาก google drive 
 
 ## นำเข้าข้อมูลจาก URL
-1. ใช้ pandas ไปอ่านข้อมูล (.csv) จาก URL และเก็บไว้ในรูปของ DataFrame
+1. ใช้ pandas ไปอ่านข้อมูลจาก URL และเก็บไว้ในรูปของ DataFrame
 
 ``` python
 import pandas as pd
 url = 'https://gist.githubusercontent.com/curran/a08a1080b88344b0c8a7/raw/639388c2cbc2120a14dcf466e85730eb8be498bb/iris.csv'
-df = pd.read_csv(url, error_bad_lines=False)
+data = pd.read_csv(url)
 ``` 
+2. ลองปริ้นท์ data ออกมาดูด้วยคำสั่ง `print(data)`
+![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive4.png)
 
 ## นำเข้าข้อมูลที่อยู่ใน computer
 1. รันคำสั่งด้านล่างใน colab
