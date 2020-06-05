@@ -36,8 +36,9 @@ drive.mount('/content/gdrive')
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive.png)
 
 3. หลังจากการเชื่อมต่อสำเร็จจะเห็น `Mounted at /content/gdrive`
-![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive3.png)
 ถึงตรงนี้เราสามารถพิมพ์คำสั่ง command line ประเภท `ls` หรือ `cd` หรือ `pwd` เพื่อทดสอบว่าเราสามารถเข้าถึง google drive ของเราได้แล้วหรือยัง เช่น พิมพ์ `ls` จะเห็น `\gdrive` ปรากฎขึ้นซึ่งก็แสดงว่า colab มองเห็นและเข้าถึง google drive ของเราได้แล้ว  
+![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive3.png)
+
 
 4. ใช้ pandas ไปอ่านไฟล์ข้อมูลที่อยู่ google drive ของเรา เข้ามา และเก็บช้อมูลไว้ในรูปของ DataFrame
 ``` python
