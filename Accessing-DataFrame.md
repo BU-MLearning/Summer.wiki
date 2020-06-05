@@ -44,7 +44,7 @@ data1[["2005"]]
 data1[["2005", "2008", "2009"]]
 ``` 
 
-![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_05.png)
+
 
 
 
