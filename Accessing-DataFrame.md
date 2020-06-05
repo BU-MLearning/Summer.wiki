@@ -52,5 +52,14 @@ data1[1:3]
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_07.png)
 
+ดึงเฉพาะ row ที่ชื่อ Alaska ถึงแถวที่ชื่อ California ออกมา
+``` python
+data1["Alaska":"California"]
+``` 
+![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_08.png)
+
+![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_09.png)
+
+
 
 
