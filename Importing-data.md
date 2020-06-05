@@ -14,7 +14,7 @@ url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/iris.csv'
 data = pd.read_csv(url)
 ``` 
 2. ลองปริ้นท์ data ออกมาดูด้วยคำสั่ง `print(data)`
-![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive4.png)
+![](https://github.com/BU-MLearning/Summer/blob/master/data_from_URL.png)
 
 ## นำเข้าข้อมูลที่อยู่ใน computer
 1. รันคำสั่งด้านล่างใน colab
