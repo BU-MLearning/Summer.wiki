@@ -5,6 +5,15 @@
 * นำเข้าข้อมูลจาก computer ของผู้ใช้ 
 * นำเข้าข้อมูลจาก google drive ของผู้ใช้   
 
+## นำเข้าข้อมูลจาก URL
+2. ใช้ pandas ไปอ่านข้อมูลจาก URL และเก็บไว้ในรูปของ DataFrame
+
+``` python
+import pandas as pd
+url = 'https://gist.githubusercontent.com/curran/a08a1080b88344b0c8a7/raw/639388c2cbc2120a14dcf466e85730eb8be498bb/iris.csv'
+df = pd.read_csv(url, error_bad_lines=False)
+``` 
+
 ## นำเข้าข้อมูลที่อยู่ใน computer
 1. รันคำสั่งด้านล่างใน colab
 ``` python
