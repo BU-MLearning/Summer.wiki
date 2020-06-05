@@ -39,11 +39,12 @@ drive.mount('/content/gdrive')
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive3.png) <br>
 ถึงตรงนี้เราสามารถพิมพ์คำสั่ง command line ประเภท `ls` หรือ `cd` หรือ `pwd` เพื่อทดสอบว่าเราสามารถเข้าถึง google drive ของเราได้แล้วหรือยัง เช่น พิมพ์ `ls` จะเห็น `\gdrive` ปรากฎขึ้นซึ่งก็แสดงว่า colab มองเห็นและเข้าถึง google drive ของเราได้แล้ว 
 
-4. ใช้ pandas ไปอ่านไฟล์ข้อมูลที่อยู่ google drive ของเรา เข้ามา และเก็บช้อมูลไว้ในรูปของ DataFrame <br>
+4. ใช้ pandas ไปอ่านไฟล์ข้อมูลที่อยู่ google drive ของเรา เข้ามา และเก็บช้อมูลไว้ในรูปของ DataFrame <br><br>
+หมายเหตุ: path ที่เก็บข้อมูล (ในที่นี้คือ `/content/gdrive/My Drive/Colab Notebooks/data/iris.csv`) ขึ้นอยู่กับแต่ละผู้ใช้ว่าเก็บไว้โฟลเดอร์ใดใน google drive ของตนเอง
+
 ``` python
 import pandas as pd
 train_data = pd.read_csv('/content/gdrive/My Drive/Colab Notebooks/data/iris.csv')
 ```
-> หมายเหตุ: path ที่เก็บข้อมูล (ในที่นี้คือ `/content/gdrive/My Drive/Colab Notebooks/data/iris.csv`) ขึ้นอยู่กับแต่ละผู้ใช้ว่าเก็บไว้โฟลเดอร์ใดใน google drive ของตนเอง <br>
 5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง `print(train_data)`
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive4.png)
