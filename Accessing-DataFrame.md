@@ -1,0 +1,22 @@
+# การเข้าถึงข้อมูลประเภท DataFrame
+
+ข้อมูลที่ถูก import เข้ามาใน colab ส่วนมากนิยมเก็บไว้ในรูปของ DataFrame ดังนั้นการเข้าถึง DataFrame จึงเป็นสิ่งที่หลีกเลี่ยงไม่ได้ โดยเฉพาะอย่างยิ่งหากต้องการนำข้อมูลไปใช้งานต่อ ในบทความนี้จะแนะนำแนวทางการจัดการกับ DataFrame เบื้องต้น โดยมีหัวข้อดังนี้ <br>
+  
+* Reading a CSV file from a URL with pandas
+* Assigning an index column to pandas dataframe
+* Extracting a subset of a pandas dataframe 
+* Extracting a column of a pandas dataframe
+* Extracting a row of a pandas dataframe
+* Extracting specific columns of a pandas dataframe
+* Extracting specific rows of a pandas dataframe
+* Extracting a single cell from a pandas dataframe
+* Position based indexing
+
+## Reading a CSV file from a URL with pandas
+1. ใช้ pandas ไปอ่านข้อมูลจาก URL และเก็บไว้ในรูปของ DataFrame
+
+``` python
+import pandas as pd
+url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/iris.csv'
+data = pd.read_csv(url)
+``` 
