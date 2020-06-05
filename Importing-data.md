@@ -45,6 +45,7 @@ drive.mount('/content/gdrive')
 import pandas as pd
 train_data = pd.read_csv('/content/gdrive/My Drive/Colab Notebooks/data/iris.csv')
 ```
+<br>
 หมายเหตุ: path ที่เก็บข้อมูล (ในที่นี้คือ `iris.csv`) ขึ้นอยู่กับแต่ละผู้ใช้ว่าเก็บไว้โฟลเดอร์ใดใน google drive ของตนเอง 
 
 5. ลองปริ้นท์ train_data ออกมาดูด้วยคำสั่ง `print(train_data)`
