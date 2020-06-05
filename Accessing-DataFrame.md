@@ -25,5 +25,4 @@ data = pd.read_csv(url)
 ``` python
 data1 = data.set_index("State", drop = False)
 ``` 
-
-![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_02.jpg)
+![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_03.png)
