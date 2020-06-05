@@ -60,6 +60,12 @@ data1["Alaska":"California"]
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_09.png)
 
+## ดึงแค่ 1 cell ของ dataframe ออกมา
+``` python
+data1.loc["California","2013"]
+``` 
+
+
 
 
 
