@@ -7,10 +7,7 @@
 * ดึง subset ของ dataframe ออกมา 
 * ดึงบาง column ของ dataframe ออกมา
 * ดึงบาง row ของ dataframe ออกมา
-* Extracting specific columns of a dataframe
-* Extracting specific rows of a dataframe
-* Extracting a single cell from a dataframe
-* Position based indexing
+* ดึงแค่ 1 cell ของ dataframe ออกมา
 
 ## อ่าน CSV ไฟล์จาก URL
 ``` python
@@ -45,7 +42,7 @@ data1[["2005", "2008", "2009"]]
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_06.png)
 
-สามารถหา ค่าเฉลี่ยของแต่ละ column ได้ด้วยคำสั่ง 
+สามารถหาค่าเฉลี่ย (mean) ของแต่ละ column ได้ด้วยคำสั่ง 
 ``` python
 data1[["2005", "2008", "2009"]].mean()
 ``` 
