@@ -18,4 +18,4 @@ import pandas as pd
 url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/income_data.csv'
 data = pd.read_csv(url)
 ``` 
-![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_01.jpg)
+![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_01.png)
