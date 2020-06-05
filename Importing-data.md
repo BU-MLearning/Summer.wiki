@@ -10,7 +10,7 @@
 
 ``` python
 import pandas as pd
-url = 'https://gist.githubusercontent.com/curran/a08a1080b88344b0c8a7/raw/639388c2cbc2120a14dcf466e85730eb8be498bb/iris.csv'
+url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/iris.csv'
 data = pd.read_csv(url)
 ``` 
 2. ลองปริ้นท์ data ออกมาดูด้วยคำสั่ง `print(data)`
