@@ -64,6 +64,10 @@ data1["Alaska":"California"]
 ``` python
 data1.loc["California","2013"]
 ``` 
+หรือ
+``` python
+data1.iat[2,2]
+``` 
 
 
 
