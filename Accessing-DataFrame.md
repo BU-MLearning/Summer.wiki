@@ -45,6 +45,11 @@ data1[["2005", "2008", "2009"]]
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_06.png)
 
+สามารถหา ค่าเฉลี่ยของแต่ละ column ได้ด้วยคำสั่ง 
+``` python
+data1[["2005", "2008", "2009"]].mean()
+``` 
+
 ## ดึงบาง row ของ dataframe ออกมา
 ดึงเฉพาะ row ที่ 1 ถึง 3 ออกมา
 ``` python
@@ -56,8 +61,6 @@ data1[1:3]
 ``` python
 data1["Alaska":"California"]
 ``` 
-![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_08.png)
-
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_09.png)
 
 
