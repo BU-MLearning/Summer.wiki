@@ -6,7 +6,7 @@
 * นำเข้าข้อมูลจาก google drive ของผู้ใช้   
 
 ## นำเข้าข้อมูลจาก URL
-2. ใช้ pandas ไปอ่านข้อมูลจาก URL และเก็บไว้ในรูปของ DataFrame
+1. ใช้ pandas ไปอ่านข้อมูลจาก URL และเก็บไว้ในรูปของ DataFrame
 
 ``` python
 import pandas as pd
