@@ -35,10 +35,11 @@ data1.loc["Alaska":"Arkansas","2005":"2007"]
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_04.png)
 
 ## Extracting column(s) of a dataframe
+ดึงออกมา 1 แถว
 ``` python
 data1[["2005"]]
 ``` 
-
+ดึงออกมา 3 แถว
 ``` python
 data1[["2005", "2008", "2009"]]
 ``` 
