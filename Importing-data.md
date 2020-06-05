@@ -38,3 +38,9 @@ drive.mount('/content/gdrive')
 3. หลังจากการเชื่อมต่อสำเร็จจะเห็น `Mounted at /content/gdrive`
 ![](https://github.com/BU-MLearning/Summer/blob/master/data_from_gdrive3.png)
 ถึงตรงนี้เราสามารถพิมพ์คำสั่ง command line ประเภท `ls` หรือ `cd` หรือ `pwd` เพื่อทดสอบว่าเราสามารถเข้าถึง google drive ของเราได้แล้วหรือยัง เช่น พิมพ์ `ls` จะเห็น `\gdrive` ปรากฎขึ้นซึ่งก็แสดงว่า colab มองเห็นและเข้าถึง google drive ของเราได้แล้ว  
+
+4. ใช้ pandas เก็บข้อมูลที่ import เข้ามา ไว้ในรูปของ DataFrame
+``` python
+import pandas as pd
+test_data = pd.read_csv('/content/gdrive/My Drive/Colab Notebooks/data/iris.csv')
+```
