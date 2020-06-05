@@ -35,9 +35,9 @@ data1.loc["Alaska":"Arkansas","2005":"2007"]
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_04.png)
 
 ## Extracting column(s) of a dataframe
-1. ดึงออกมา 1 แถว ของปี 2005 ใช้คำสั่ง `data1["2005"]`
+1. ดึงออกมา 1 แถว ใช้คำสั่ง `data1["2005"]`
 
-2. ดึงออกมา 3 แถว ของปี 2005 2008 และ 2009 ใช้คำสั่ง `data1[["2005", "2008", "2009"]]`
+2. ดึงออกมา 3 แถว ใช้คำสั่ง `data1[["2005", "2008", "2009"]]`
 
 
 
