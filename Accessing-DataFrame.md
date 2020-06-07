@@ -28,10 +28,11 @@ data = pd.read_csv(url)
 
 
 ## กำหนด index column ให้กับ dataframe
-เราสามารถเลือกให้ column ใด column หนึ่งเป็น index column ได้ ซึ่ง index column จะอยู่ด้านหน้าสุดและถูกใช้อ้างอิงเวลาต้องการจะเข้าถึงข้อมูลใน dataframe ในตัวอย่างนี้จะให้ State เป็น index column ด้วยคำสั่งด้านล่าง
+เราสามารถเลือกให้ column ใด column หนึ่งเป็น index column ได้ ซึ่ง index column จะอยู่ด้านหน้าสุดและถูกใช้อ้างอิงเวลาต้องการจะเข้าถึงข้อมูลใน dataframe ในตัวอย่างนี้กำหนดให้ State เป็น index column โดยใช้คำสั่ง
 ``` python
 data1 = data.set_index("State", drop = False)
 ``` 
+`drop = False` หมายถึง column `State` ยังคงปรากฎอยู่ใน dataframe
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_03.png)
 
 ## ดึง subset ของ dataframe ออกมา
