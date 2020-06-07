@@ -21,9 +21,9 @@ data = pd.read_csv(url)
 
 สามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยในที่นี้จะเห็น output เป็น
 
-``
+```
 (5, 11)
-``
+```
 
 
 
