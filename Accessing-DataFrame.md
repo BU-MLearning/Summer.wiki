@@ -10,12 +10,22 @@
 * ดึงแค่ 1 cell ของ dataframe ออกมา
 
 ## อ่าน CSV ไฟล์จาก URL
+ส่วนใหญ่ข้อมูลที่ import เข้ามาจะถูกเก็บในรูปแบบของ DataFrame ในตัวอย่างนี้จะให้การ import ข้อมูลจาก URL มาเก็บไว้ในรูปตัวแปร `data` ซึ่งเป็นตัวแปรประเภท dataframe
+
 ``` python
 import pandas as pd
 url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/income_data.csv'
 data = pd.read_csv(url)
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_01.png)
+
+สามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยในที่นี้จะเห็น output เป็น
+
+``
+(5, 11)
+``
+
+
 
 ## กำหนด index column ให้กับ dataframe
 
