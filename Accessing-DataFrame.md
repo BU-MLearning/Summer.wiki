@@ -44,13 +44,13 @@ data1[["2005"]]
 ``` 
 ดึงออกมา 3 แถว
 ``` python
-data1[["2005", "2008", "2009"]]
+data1[["2007", "2008", "2009"]]
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_06.png)
 
 สามารถหาค่าเฉลี่ย (mean) ของแต่ละ column ได้ด้วยคำสั่ง 
 ``` python
-data1[["2005", "2008", "2009"]].mean()
+data1[["2007", "2008", "2009"]].mean()
 ``` 
 
 ## ดึงบาง row ของ dataframe ออกมา
