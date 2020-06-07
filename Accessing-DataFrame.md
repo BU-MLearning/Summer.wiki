@@ -19,12 +19,7 @@ data = pd.read_csv(url)
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_01.png)
 
-เราสามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยในที่นี้จะเห็น output เป็น
-
-```
-(5, 11)
-```
-จาก outpu จะเห็นว่า `data` มี 5 rows (แถวในแนวนอน) และ 11 columns (แถวในแนวตั้ง)  
+เราสามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยหลังจากรันจะเห็น output เป็น `(5, 11)` ซึ่งหมายความว่า `data` มี 5 rows (แถวในแนวนอน) และ 11 columns (แถวในแนวตั้ง)  
 
 
 ## กำหนด index column ให้กับ dataframe
