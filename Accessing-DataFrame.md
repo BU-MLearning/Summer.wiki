@@ -28,7 +28,7 @@ data = pd.read_csv(url)
 
 
 ## กำหนด index column ให้กับ dataframe
-
+เราสามารถเลือกให้ column ใด column หนึ่งเป็น index column ได้ ซึ่ง index column จะเลื่อนมาอยู่ด้านหน้าสุด ในตัวอย่างนี้จะให้ State เป็น index column ด้วยคำสั่งด้านล่าง
 ``` python
 data1 = data.set_index("State", drop = False)
 ``` 
