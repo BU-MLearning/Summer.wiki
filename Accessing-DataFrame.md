@@ -27,7 +27,7 @@ data = pd.read_csv(url)
 ``` python
 data1 = data.set_index("State", drop = False)
 ``` 
-`drop = False` หมายถึง column `State` ยังคงปรากฎอยู่ใน dataframe
+`drop = False` หมายถึง column `State` ยังคงปรากฎอยู่ใน dataframe แต่หากไม่ต้องการให้ `State` อยู่ใน dataframe ใช้ `drop = True`
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_03.png)
 
 ## ดึง subset ของ dataframe ออกมา
