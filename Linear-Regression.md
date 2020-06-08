@@ -2,18 +2,18 @@ Linear regression เป็นเทคนิค machine learning ที่น�
   
 * นำเข้าข้อมูลจาก URL
 * แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
-* การ train โมเดล และ test โมเดล
-* 
+* การ train โมเดล
+* การ test ประสิทธิภาพของโมเดล
 
 ## นำเข้าข้อมูลจาก URL
-ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือ ยอดขายของบริษัทหนึ่งที่มีความสัมพันธ์กับงยโฆษณาในช่องทางไม่ว่าจะเป็น ทีวี วิทยุ และหนังสือพิมพ์
+ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้าของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี วิทยุ และหนังสือพิมพ์
 
 ``` python
 import pandas as pd
 url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/advertising.csv'
 data = pd.read_csv(url)
 ``` 
-![](https://github.com/BU-MLearning/Summer/blob/master/linear_01.png)
+![](https://github.com/BU-MLearning/Summer/blob/master/linear_02.png)
 
 เราสามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยหลังจากรันจะเห็น output เป็น `(5, 11)` ซึ่งหมายความว่า `data` มี 5 rows (แถวในแนวนอน) และ 11 columns (แถวในแนวตั้ง)  
 
