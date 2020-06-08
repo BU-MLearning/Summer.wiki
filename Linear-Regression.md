@@ -6,10 +6,8 @@ Linear regression เป็นเทคนิคที่นิยมใช้�
 * การ test ประสิทธิภาพของโมเดล
 * การนำโมเดลไปใช้งาน
 
-
 ## นำเข้าข้อมูลจาก URL
-ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper) จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้
-
+ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper) 
 ``` python
 import pandas as pd
 url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/advertising.csv'
@@ -17,9 +15,11 @@ data = pd.read_csv(url)
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_01.png)
 
-เราเรียก TV radio และ newspaper ว่า features และ เรียก sales ว่า target
+เราเรียก `TV` `radio` และ `newspaper` ว่า `features` และ เรียก `sales` ว่า `target`
 
-## กำหนด index column ให้กับ dataframe
+## แบ่งข้อมูลออกเป็น 2 ส่วน
+จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่ในบทความนี้จะพูดถึง linear regression ดังนั้นจึงจะใช้แค่ 1 features
+
 เราสามารถเลือกให้ column ใด column หนึ่งเป็น index column ได้ ซึ่ง index column จะอยู่ด้านหน้าสุดและถูกใช้อ้างอิงเวลาต้องการจะเข้าถึงข้อมูลใน dataframe ในตัวอย่างนี้กำหนดให้ `State` เป็น index column
 ``` python
 data1 = data.set_index("State", drop = False)
