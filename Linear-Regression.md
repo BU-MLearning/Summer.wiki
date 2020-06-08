@@ -1,8 +1,9 @@
-Linear regression เป็นเทคนิค machine learning ที่นิยมใช้เพื่อประมาณค่าต่างๆ เช่น ทำนายเงินเดือนของโปรแกรมเมอร์จากข้อมูลอายุการทำงาน หรือ ประมาณส่วนสูงของผู้ชายจากข้อมูลอายุ <br>
+Linear regression เป็นเทคนิค machine learning ที่นิยมใช้เพื่อประมาณค่าต่างๆ เช่น ประมาณเงินเดือนของโปรแกรมเมอร์จากข้อมูลอายุการทำงาน หรือ ประมาณส่วนสูงของผู้ชายจากข้อมูลอายุ <br>
   
 * นำเข้าข้อมูลจาก URL
-* แบ่งข้อมูลออกเป็น 2 ส่วน (features และ target)
-* ทำการ train โมเดล ด้วย
+* แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
+* การ train โมเดล และ test โมเดล
+* 
 
 ## นำเข้าข้อมูลจาก URL
 ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือ ยอดขายของบริษัทหนึ่งที่มีความสัมพันธ์กับงยโฆษณาในช่องทางไม่ว่าจะเป็น ทีวี วิทยุ และหนังสือพิมพ์
@@ -12,7 +13,7 @@ import pandas as pd
 url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/advertising.csv'
 data = pd.read_csv(url)
 ``` 
-![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_01.png)
+![](https://github.com/BU-MLearning/Summer/blob/master/linear_01.png)
 
 เราสามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยหลังจากรันจะเห็น output เป็น `(5, 11)` ซึ่งหมายความว่า `data` มี 5 rows (แถวในแนวนอน) และ 11 columns (แถวในแนวตั้ง)  
 
