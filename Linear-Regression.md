@@ -31,9 +31,6 @@ import statsmodels.api as sm
 ## เลือก feature ที่สนใจออกมา
 จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression จึงจะใช้แค่ 1 feature เท่านั้น โดยเลือก `TV` เป็น feature ที่จะนำมาใช้คู่กับ `sales` เพื่อ train โมเดล
 
-
-## ดึง subset ของ dataframe ออกมา
-
 ``` python
 plt.figure(figsize=(16, 8))
 plt.scatter(
