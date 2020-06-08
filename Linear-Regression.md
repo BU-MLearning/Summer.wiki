@@ -35,7 +35,15 @@ import statsmodels.api as sm
 ## ดึง subset ของ dataframe ออกมา
 
 ``` python
-data1.loc["Alaska":"Arkansas","2005":"2007"]
+plt.figure(figsize=(16, 8))
+plt.scatter(
+    data['TV'],
+    data['sales'],
+    c='black'
+)
+plt.xlabel("Money spent on TV ads ($)")
+plt.ylabel("Sales ($)")
+plt.show()
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_04.png)
 
