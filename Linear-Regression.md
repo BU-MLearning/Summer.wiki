@@ -15,7 +15,7 @@ import pandas as pd
 url = 'https://raw.githubusercontent.com/BU-MLearning/Summer/master/advertising.csv'
 data = pd.read_csv(url)
 ``` 
-![](https://github.com/BU-MLearning/Summer/blob/master/linear_02.png)
+![](https://github.com/BU-MLearning/Summer/blob/master/linear_01.png)
 
 เราเรียก TV radio และ newspaper ว่า features และ เรียก sales ว่า target
 
