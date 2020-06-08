@@ -6,7 +6,7 @@ Linear regression เป็นเทคนิคที่นิยมใช้�
 * การ test ประสิทธิภาพของโมเดล
 * การนำโมเดลไปใช้งาน
 
-## นำเข้าข้อมูลจาก URL
+## นำเข้าข้อมูล
 ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper) 
 ``` python
 import pandas as pd
@@ -15,7 +15,7 @@ data = pd.read_csv(url)
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_01.png)
 
-เราเรียก `TV` `radio` และ `newspaper` ว่า features และ เรียก `sales` ว่า target
+เราเรียก `TV` `radio` และ `newspaper` ว่า features และ เรียก `sales` ว่า target ซึ่งในข้อมูลชุดนี้มีด้วยกันทั้งหมด 4 features และ target เป็นค่าตัวเลขแบบต่อเนื่อง
 
 ## แบ่งข้อมูลออกเป็น 2 ส่วน
 จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression ดังนั้นจึงจะใช้แค่ 1 feature เท่านั้น
