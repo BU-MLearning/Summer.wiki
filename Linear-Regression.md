@@ -18,11 +18,15 @@ data = pd.read_csv(url)
 เราเรียก `TV` `radio` และ `newspaper` ว่า features และ เรียก `sales` ว่า target ซึ่งในข้อมูลชุดนี้มีด้วยกันทั้งหมด 4 features และ target เป็นค่าตัวเลขแบบต่อเนื่อง
 
 ## แบ่งข้อมูลออกเป็น 2 ส่วน
-จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression ดังนั้นจึงจะใช้แค่ 1 feature เท่านั้น
+จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression จึงจะใช้แค่ 1 feature เท่านั้น โดยเลือก `TV` เป็น feature เพื่อจะนำมา
 
-เราสามารถเลือกให้ column ใด column หนึ่งเป็น index column ได้ ซึ่ง index column จะอยู่ด้านหน้าสุดและถูกใช้อ้างอิงเวลาต้องการจะเข้าถึงข้อมูลใน dataframe ในตัวอย่างนี้กำหนดให้ `State` เป็น index column
 ``` python
-data1 = data.set_index("State", drop = False)
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import r2_score
+import statsmodels.api as sm
 ``` 
 หมายเหตุ: `drop = False` หมายถึง `State` ยังคงปรากฎอยู่ใน dataframe แต่หากไม่ต้องการให้ `State` อยู่ใน dataframe ใช้ `drop = True`
 ![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_03.png)
