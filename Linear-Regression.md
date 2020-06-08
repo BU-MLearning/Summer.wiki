@@ -18,10 +18,9 @@ data = pd.read_csv(url)
 เราเรียก `TV` `radio` และ `newspaper` ว่า features และ เรียก `sales` ว่า target ซึ่งในข้อมูลชุดนี้มีด้วยกันทั้งหมด 4 features และ target เป็นค่าตัวเลขแบบต่อเนื่อง
 
 ## แบ่งข้อมูลออกเป็น 2 ส่วน
-จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression จึงจะใช้แค่ 1 feature เท่านั้น โดยเลือก `TV` เป็น feature เพื่อจะนำมา
+จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression จึงจะใช้แค่ 1 feature เท่านั้น โดยเลือก `TV` เป็น feature ที่จะนำมาใช้คู่กับ `sales` เพื่อ train โมเดล
 
 ``` python
-import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.linear_model import LinearRegression
