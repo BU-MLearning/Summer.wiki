@@ -8,7 +8,7 @@ Linear regression เป็นเทคนิค machine learning ที่น�
 
 
 ## นำเข้าข้อมูลจาก URL
-ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper)
+ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper) จากข้อมูลชุดนี้หากต้องเราการประมาณยอดขาย (sales) เมื่อระบุงบ TV radio และ newspaper มาให้ 
 
 ``` python
 import pandas as pd
@@ -17,7 +17,7 @@ data = pd.read_csv(url)
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_02.png)
 
-เราสามารถดูขนาดของ dataframe ได้ด้วยคำสั่ง `data.shape` โดยหลังจากรันจะเห็น output เป็น `(5, 11)` ซึ่งหมายความว่า `data` มี 5 rows (แถวในแนวนอน) และ 11 columns (แถวในแนวตั้ง)  
+เราเรียก  
 
 
 ## กำหนด index column ให้กับ dataframe
