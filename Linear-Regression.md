@@ -1,6 +1,6 @@
 Linear regression เป็นเทคนิคที่นิยมใช้เพื่อประมาณค่าต่างๆ เช่น ประมาณเงินเดือนของโปรแกรมเมอร์จากข้อมูลอายุการทำงาน หรือ ประมาณส่วนสูงของผู้ชายจากข้อมูลอายุ โดยหากพูดถึง linear regression จะหมายถึงการประมาณค่าจาก input ค่าเดียว แต่หากเป็น multiple linear regression ก็จะหมายถึง การประมาณค่าจาก input มากกว่า 1 ค่า<br>
   
-* นำเข้าข้อมูล
+* นำเข้าข้อมูลและไลบรารี่ที่จำเป็น
 * เลือกและดึง feature ที่สนใจออกมา
 * แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
 * การ train โมเดล
@@ -18,9 +18,6 @@ data = pd.read_csv(url)
 
 เราเรียก `TV` `radio` และ `newspaper` ว่า features และ เรียก `sales` ว่า target ซึ่งในข้อมูลชุดนี้มีด้วยกันทั้งหมด 4 features และ target เป็นค่าตัวเลขแบบต่อเนื่อง
 
-## เลือกและดึง feature ที่สนใจออกมา
-จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression จึงจะใช้แค่ 1 feature เท่านั้น โดยเลือก `TV` เป็น feature ที่จะนำมาใช้คู่กับ `sales` เพื่อ train โมเดล
-
 ``` python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -28,8 +25,10 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import r2_score
 import statsmodels.api as sm
 ``` 
-หมายเหตุ: `drop = False` หมายถึง `State` ยังคงปรากฎอยู่ใน dataframe แต่หากไม่ต้องการให้ `State` อยู่ใน dataframe ใช้ `drop = True`
-![](https://github.com/BU-MLearning/Summer/blob/master/dataframe_03.png)
+
+## เลือกและดึง feature ที่สนใจออกมา
+จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้ เราสามารถใช้เทคนิค multiple linear regression ได้ แต่บทความนี้จะพูดถึง linear regression จึงจะใช้แค่ 1 feature เท่านั้น โดยเลือก `TV` เป็น feature ที่จะนำมาใช้คู่กับ `sales` เพื่อ train โมเดล
+
 
 ## ดึง subset ของ dataframe ออกมา
 
