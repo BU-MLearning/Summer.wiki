@@ -8,7 +8,7 @@ Linear regression เป็นเทคนิคที่นิยมใช้�
 
 
 ## นำเข้าข้อมูลจาก URL
-ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper) จากข้อมูลชุดนี้หากต้องเราการประมาณยอดขาย (sales) เมื่อระบุงบ TV radio และ newspaper มาให้ 
+ตัวอย่างนี้ import ข้อมูลจาก URL โดยข้อมูลนี้คือยอดขายสินค้า (sales) ของบริษัทหนึ่งที่มีความสัมพันธ์กับงบโฆษณาที่ลงใน ทีวี (TV) วิทยุ (radio) และหนังสือพิมพ์ (newspaper) จากข้อมูลชุดนี้หากเราต้องการประมาณยอดขาย (sales) เมื่อกำหนดงบ TV radio และ newspaper มาให้
 
 ``` python
 import pandas as pd
@@ -17,8 +17,7 @@ data = pd.read_csv(url)
 ``` 
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_02.png)
 
-เราเรียก  
-
+เราเรียก TV radio และ newspaper ว่า features และ เรียก sales ว่า target
 
 ## กำหนด index column ให้กับ dataframe
 เราสามารถเลือกให้ column ใด column หนึ่งเป็น index column ได้ ซึ่ง index column จะอยู่ด้านหน้าสุดและถูกใช้อ้างอิงเวลาต้องการจะเข้าถึงข้อมูลใน dataframe ในตัวอย่างนี้กำหนดให้ `State` เป็น index column
