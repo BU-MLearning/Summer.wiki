@@ -42,3 +42,5 @@ plt.xlabel("Money spent on TV ads ($)")
 plt.ylabel("Sales ($)")
 plt.show()
 ``` 
+
+![](https://github.com/BU-MLearning/Summer/blob/master/linear_03.png)
