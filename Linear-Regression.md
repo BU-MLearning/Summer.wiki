@@ -57,6 +57,10 @@ y = data['sales'].values.reshape(-1,1)
 
 ## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
 ``` python
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
+```
+
+``` python
 reg = LinearRegression()
 reg.fit(X, y)
 ```
