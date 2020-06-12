@@ -2,6 +2,7 @@ Linear regression เป็นเทคนิคที่นิยมใช้�
   
 * นำเข้าข้อมูลและไลบรารี่ที่จำเป็น
 * เลือกและดึง feature ที่สนใจออกมา
+* กำหนด features และ target
 * แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
 * การ train โมเดล
 * การ test ประสิทธิภาพของโมเดล
@@ -45,9 +46,11 @@ plt.show()
 
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_03.png)
 
-## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
+## กำหนด feature และ target
+ในที่ให้ `TV` เป็นเพียง feature เดียวที่ใช้ และ `sales` เป็น target 
 ``` python
 X = data['TV'].values.reshape(-1,1)
 y = data['sales'].values.reshape(-1,1)
 
 ```
+## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
