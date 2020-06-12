@@ -56,6 +56,7 @@ y = data['sales'].values.reshape(-1,1)
 `data['TV']` เป็น array แบบ 1D ซึ่งใช้ไม่ได้กับฟังชั่น `LinearRegression.fit(X,y)` ที่ไม่ยอมรับ array แบบ 1D จึงจำเป็นต้องใช้ reshape(-1,1) เพื่อกำหนดให้ `data['TV']` กลายเป็น array แบบ 2D ที่ต้องมีจำนวน column = 1
 
 ## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
+ใช้ `train_test_split()` แบ่งข้อมูลเป็น 2 ส่วน โดยข้อมูลสำหรับ train โมเดลจะถูกเก็บไว้ในตัวแปร `X_train` และ `y_train` และข้อมูลสำหรับ test จะถุกเก็บไว้ในตัวแปร `X_test` และ `y_test`
 ``` python
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
 ```
