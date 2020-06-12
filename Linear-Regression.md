@@ -56,3 +56,7 @@ y = data['sales'].values.reshape(-1,1)
 หมายเหตุ: `data['TV']` เป็น array แบบ 1D ซึ่งใช้ไม่ได้กับฟังชั่น `LinearRegression.fit()` ที่ไม่ยอมรับ array แบบ 1D จึงจำเป็นต้องใช้ reshape(-1,1) เพื่อกำหนดให้ `data['TV']` กลายเป็น array แบบ 2D ที่ต้องมีจำนวน column = 1
 
 ## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
+``` python
+reg = LinearRegression()
+reg.fit(X, y)
+```
