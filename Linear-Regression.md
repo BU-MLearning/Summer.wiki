@@ -47,7 +47,7 @@ plt.show()
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_03.png)
 
 ## กำหนด feature และ target
-ในที่ให้ `TV` เป็นเพียง feature เดียวที่ใช้ และ `sales` เป็น target 
+ในที่ให้ `TV` เป็นเพียง feature และ `sales` เป็น target โดยเก็บไว้ในตัวแปร `X` และ `y` ตามลำดับ 
 ``` python
 X = data['TV'].values.reshape(-1,1)
 y = data['sales'].values.reshape(-1,1)
