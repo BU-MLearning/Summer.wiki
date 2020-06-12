@@ -57,11 +57,14 @@ y = data['sales'].values.reshape(-1,1)
 ## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
 ใช้ `train_test_split()` แบ่งข้อมูลเป็น 2 ส่วน โดยข้อมูลสำหรับ train โมเดลจะถูกเก็บไว้ในตัวแปร `X_train` และ `y_train` และข้อมูลสำหรับ test จะถุกเก็บไว้ในตัวแปร `X_test` และ `y_test`
 ``` python
-from sklearn.linear_model import LinearRegression
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
 ```
+ในที่นี้ `test_size = 0.3` คือการแบ่งข้อมูลออกมา 30% จากข้อมูลทั้งหมด เพื่อนำไป test ส่วน 70% ที่เหลือจะถูกนำไป train โมเดล
+
 ## การ train โมเดล
+
 ``` python
+from sklearn.linear_model import LinearRegression
 reg = LinearRegression()
 reg.fit(X, y)
 ```
