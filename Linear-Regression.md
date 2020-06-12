@@ -44,3 +44,10 @@ plt.show()
 ``` 
 
 ![](https://github.com/BU-MLearning/Summer/blob/master/linear_03.png)
+
+## แบ่งข้อมูลเป็น 2 ส่วน สำหรับ train และ test
+``` python
+X = data['TV'].values.reshape(-1,1)
+y = data['sales'].values.reshape(-1,1)
+
+```
