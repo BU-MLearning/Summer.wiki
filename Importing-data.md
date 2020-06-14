@@ -4,6 +4,7 @@
 * นำเข้าข้อมูลจาก URL
 * นำเข้าข้อมูลจาก computer
 * นำเข้าข้อมูลจาก google drive 
+<br>
 หมายเหตุ: จริงๆยังมีวิธีนำเข้าข้อมูลอีกหลากหลายวิธี เช่น [การนำเข้าข้อมูลจาก Kaggle](https://albahnsen.com/2018/07/22/how-to-download-kaggle-data-into-google-colab/)
 ## นำเข้าข้อมูลจาก URL
 1. ใช้ pandas ไปอ่านข้อมูลจาก URL และเก็บไว้ในรูปของ DataFrame
